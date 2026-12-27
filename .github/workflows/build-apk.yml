@@ -38,7 +38,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.buildozer
-          key: buildozer-${{ runner.os }}-v1
+          key: buildozer-${{ runner.os }}-v2-ndk25b
 
       - name: 构建 debug APK
         # spec 中 android.accept_sdk_license = True 已自动接受许可

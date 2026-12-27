@@ -30,7 +30,7 @@ presplash.filename = %(source.dir)s/presplash.png
 # Android 版本：Android 5.0 及以上
 android.api = 31
 android.minapi = 21
-android.ndk = 23b
+android.ndk = 25b
 android.archs = arm64-v8a, armeabi-v7a
 android.permissions =
 android.wakelock = 0
