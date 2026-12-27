@@ -1,0 +1,8 @@
+.buildozer/
+bin/
+__pycache__/
+*.pyc
+save/
+*.apk
+*.aab
+.pytest_cache/
